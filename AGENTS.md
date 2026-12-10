@@ -4,7 +4,7 @@ My machine setup: a Rust CLI that installs layers composed into profiles. [`READ
 
 ## Posting exception
 
-This personal repo has no expected contributors. As an exception to the Posting rules' Human Voice default, you may write commit messages and PR descriptions. Use the exception footer. [Permission](https://github.com/Ethan-Arrowood/agentic/blob/main/rules/posting.md#permission) still applies: never commit, push, or open a PR without my go-ahead.
+This personal repo has no expected contributors. As an exception to the Posting rules' Human Voice default, you may write commit messages and PR descriptions. [Permission](https://github.com/Ethan-Arrowood/agentic/blob/main/rules/posting.md#permission) still applies: never commit, push, or open a PR without my go-ahead.
 
 ## Checks
 
