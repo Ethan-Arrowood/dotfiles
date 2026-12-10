@@ -48,7 +48,7 @@ dotfiles install --profile core --with mac-apps
 | `core` | any | zsh, git, ssh, commit signing, aliases, functions |
 | `mac-base` | macOS | Xcode CLT, Homebrew, CLI tools, macOS defaults, keyboard and mouse shortcuts, Dock, computer name, the local SSH agent in SSH logins |
 | `mac-langs` | macOS | Node (fnm, with one npm global prefix, `~/.npm-global`, shared by every version, and the globals in its [`Npmfile`](layers/mac-langs/Npmfile)), Rust (rustup), Python (uv), C/C++, Java |
-| `mac-apps` | macOS | Chrome, VS Code, Claude, Ghostty, Dashlane CLI |
+| `mac-apps` | macOS | Chrome, VS Code, Claude, Ghostty |
 | `mac-apps-extra` | macOS | Slack, Zoom, Spotify, Discord, Podman, DaisyDisk |
 | `work-harper` | any | [dispatch](src/layers/work_harper.rs) client and Claude plugin, Harper aliases and skills. On macOS: Codex, Antigravity (`agy`), gcloud, Tailscale, LastPass, GNU screen. Opt-in; no identity override |
 
@@ -274,10 +274,10 @@ Restarts are the gap. With FileVault on, the Mac waits at the unlock screen afte
 
 Commits were GPG-signed through 2026 with `79007EFD4678CB94` (RSA 4096, expires 2028-07-19). Dashlane holds the only copy of both halves. This tool no longer uses it.
 
-For manual recovery, find the id with `dcli password "GPG signing key" -o json`, then import it:
+For manual recovery, copy the private key from the "GPG signing key" entry in the Dashlane app, then import it from the clipboard:
 
 ```bash
-dcli read 'dl://<secret-id>' | gpg --import
+pbpaste | gpg --import
 gpg --edit-key 79007EFD4678CB94 trust
 ```
 

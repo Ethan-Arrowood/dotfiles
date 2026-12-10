@@ -58,7 +58,7 @@ pub fn registry() -> Vec<Layer> {
         },
         Layer {
             name: "mac-apps",
-            description: "Essential apps: Chrome, VS Code, Claude, Ghostty, Dashlane CLI.",
+            description: "Essential apps: Chrome, VS Code, Claude, Ghostty.",
             macos_only: true,
             install: layers::mac_apps::install,
         },
