@@ -2,10 +2,6 @@
 
 My machine setup: a Rust CLI that installs layers composed into profiles. [`README.md`](README.md) covers usage. Read [`ARCHITECTURE.md`](ARCHITECTURE.md) before changing code.
 
-## Posting exception
-
-This personal repo has no expected contributors. As an exception to the Posting rules' Human Voice default, you may write commit messages and PR descriptions. [Permission](https://github.com/Ethan-Arrowood/agentic/blob/main/rules/posting.md#permission) still applies: never commit, push, or open a PR without my go-ahead.
-
 ## Checks
 
 Before committing, run what CI runs:
